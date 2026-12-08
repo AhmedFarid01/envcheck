@@ -1,0 +1,15 @@
+{
+  "name": "envcheck",
+  "version": "0.1.0",
+  "description": "Compare a .env file with .env.example and report missing, empty or undocumented variables.",
+  "bin": {
+    "envcheck": "bin/envcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
